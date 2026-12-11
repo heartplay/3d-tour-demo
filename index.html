@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D-TOUR DEMO</title>
+
+    <script type="module" crossorigin src="./assets/index-1in1h8Wd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DVjdkyXn.css">
+  </head>
+  <body>
+    <div class="tour">
+      <!-- ВИДЕО ИНТРО -->
+      <!-- <div class="tour__intro intro">
+        <video
+          src="./video/intro.mp4"
+          class="intro__video"
+          playsinline
+          preload="metadata"
+          poster="./video/intro-poster.png"
+        ></video>
+
+        <button class="intro__start btn" type="button">НАЧАТЬ ТУР</button>
+      </div> -->
+
+      <!-- НАВИГАЦИОННЫЕ СТРЕЛКИ -->
+      <div
+        class="tour__direction-arrow direction-arrow direction-arrow--left direction-arrow--hidden"
+      >
+        <img src="./icons/double-arrow-right-icon.svg" alt="" />
+      </div>
+
+      <div
+        class="tour__direction-arrow direction-arrow direction-arrow--right direction-arrow--hidden"
+      >
+        <img src="./icons/double-arrow-right-icon.svg" alt="" />
+      </div>
+
+      <!-- ВЕРХНЯЯ ПАНЕЛЬ УПРАВЛЕНИЯ -->
+      <div class="tour__panel tour__panel--top">
+        <button class="tour__back-btn btn" type="button">К НАЧАЛУ</button>
+      </div>
+
+      <!-- ПЛЕЕР -->
+      <div class="tour__screen" id="viewer"></div>
+
+      <!-- НИЖНЯЯ ПАНЕЛЬ УПРАВЛЕНИЯ -->
+      <div class="tour__panel tour__panel--bot">
+        <!-- КНОПКИ СМЕНЫ ВРЕМЕНИ СУТОК -->
+        <ul class="tour__daytime-switcher daytime-switcher">
+          <li class="daytime-switcher__item">
+            <button
+              class="daytime-switcher__btn btn"
+              type="button"
+              data-time="morning"
+            >
+              УТРО
+            </button>
+          </li>
+          <li class="daytime-switcher__item">
+            <button
+              class="daytime-switcher__btn btn"
+              type="button"
+              data-time="day"
+            >
+              ДЕНЬ
+            </button>
+          </li>
+          <li class="daytime-switcher__item">
+            <button
+              class="daytime-switcher__btn btn"
+              type="button"
+              data-time="night"
+            >
+              НОЧЬ
+            </button>
+          </li>
+        </ul>
+
+        <!-- ТЕСТ ФУЛСКРИН -->
+        <!-- <button class="fullscreen-btn btn" type="button">ФУЛСКРИН</button> -->
+
+        
+      </div>
+    </div>
+
+  </body>
+</html>
